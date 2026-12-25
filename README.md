@@ -30,7 +30,7 @@ Tu configuración anterior queda en `~/copia-antes-del-escritorio-FECHA`. Ejecut
 | Impr Pant (+ SHIFT) | Captura (y editar) |
 
 ## Lo que quizá quieras tocar
-- **Monitores**: `~/.config/hypr/config/monitors.lua` (por defecto, la mayor frecuencia que admita cada uno).
+- **Monitores**: `~/.config/hypr/config/monitors.lua` (por defecto, la mayor resolución y escala automática).
 - **Teclado**: `kb_layout` en `~/.config/hypr/config/settings.lua` (viene en español).
 - **NVIDIA**: líneas comentadas al final de `~/.config/uwsm/env`.
 - **El tiempo**: pon tu ciudad en los ajustes (SUPER + H).
